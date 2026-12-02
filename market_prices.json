@@ -1,45 +1,45 @@
 {
-  "date": "30 Nov 2026",
+  "date": "1 Dec 2026",
   "source": "National Wholesale Market (AMB)",
-  "source_url": "https://ambmauritius.mu/wp-content/uploads/2026/11/DAILY-NWM-STATISTICS-VEG-FRUITS-30.11.26.pdf",
+  "source_url": "https://ambmauritius.mu/wp-content/uploads/2026/12/DAILY-NWM-STATISTICS-VEG-FRUITS-01.12.26.pdf",
   "updated_count": 40,
   "total_crops": 44,
-  "sentiment": "Association planteur e marchand legume, fruit maurice | ki legume oupe recolter, acheter direk ek planteur. | Legumes frais et Fruits a vendre",
+  "sentiment": "Association planteur e marchand legume, fruit maurice | BAZE POUR VENDRE TOUT LEGUMES | Legumes frais et Fruits a vendre | ki legume oupe recolter, acheter direk ek planteur.",
   "prices": {
     "aubergine": {
-      "low": 30,
-      "high": 40,
-      "common": 40,
+      "low": 40,
+      "high": 50,
+      "common": 50,
       "unit": "kg",
-      "qty": 2660
+      "qty": 6110
     },
     "banana": {
       "low": 4,
       "high": 7,
       "common": 5,
       "unit": "unit",
-      "qty": 910
+      "qty": 2800
     },
     "basil": {
-      "low": 150,
-      "high": 180,
-      "common": 160,
+      "low": 120,
+      "high": 150,
+      "common": 150,
       "unit": "kg",
-      "qty": 190
+      "qty": 175
     },
     "bean": {
       "low": 120,
-      "high": 140,
-      "common": 140,
+      "high": 130,
+      "common": 120,
       "unit": "kg",
-      "qty": 740
+      "qty": 1890
     },
     "beetroot": {
-      "low": 5,
+      "low": 10,
       "high": 15,
       "common": 15,
       "unit": "unit",
-      "qty": 2900
+      "qty": 4700
     },
     "broccoli": {
       "low": 75,
@@ -49,193 +49,193 @@
       "qty": 255
     },
     "cabbage": {
-      "low": 25,
-      "high": 60,
-      "common": 50,
+      "low": 20,
+      "high": 25,
+      "common": 25,
       "unit": "unit",
-      "qty": 5060
+      "qty": 7600
     },
     "carrot": {
-      "low": 50,
+      "low": 40,
       "high": 60,
-      "common": 60,
+      "common": 50,
       "unit": "kg",
-      "qty": 10050
+      "qty": 4455
     },
     "cassava": {
-      "low": 20,
-      "high": 40,
-      "common": 30,
+      "low": 10,
+      "high": 20,
+      "common": 15,
       "unit": "kg",
-      "qty": 1100
+      "qty": 1022
     },
     "cauliflower": {
-      "low": 50,
-      "high": 75,
-      "common": 60,
+      "low": 40,
+      "high": 50,
+      "common": 40,
       "unit": "unit",
-      "qty": 600
+      "qty": 970
     },
     "celery": {
       "low": 80,
       "high": 100,
-      "common": 100,
+      "common": 90,
       "unit": "kg",
-      "qty": 200
+      "qty": 280
     },
     "coriander": {
-      "low": 100,
-      "high": 150,
-      "common": 100,
+      "low": 300,
+      "high": 350,
+      "common": 300,
       "unit": "kg",
-      "qty": 944
+      "qty": 1339
     },
     "courgette": {
       "low": 25,
-      "high": 35,
+      "high": 30,
       "common": 30,
       "unit": "unit",
-      "qty": 4150
+      "qty": 2400
     },
     "cucumber": {
-      "low": 20,
+      "low": 35,
       "high": 60,
-      "common": 30,
+      "common": 40,
       "unit": "unit",
-      "qty": 8325
+      "qty": 8050
     },
     "garlic": {
       "low": 160,
       "high": 160,
       "common": 160,
       "unit": "kg",
-      "qty": 800
+      "qty": 600
     },
     "ginger": {
       "low": 70,
       "high": 80,
       "common": 80,
       "unit": "kg",
-      "qty": 966
+      "qty": 700
     },
     "gourd": {
       "low": 20,
       "high": 30,
-      "common": 30,
+      "common": 24,
       "unit": "kg",
-      "qty": 5005
+      "qty": 6900
     },
     "kohlrabi": {
       "low": 2,
-      "high": 5,
+      "high": 7,
       "common": 5,
       "unit": "unit",
-      "qty": 1200
+      "qty": 1280
     },
     "leek": {
       "low": 10,
-      "high": 20,
-      "common": 20,
+      "high": 15,
+      "common": 15,
       "unit": "unit",
-      "qty": 810
+      "qty": 575
     },
     "lettuce": {
       "low": 15,
       "high": 20,
-      "common": 20,
+      "common": 15,
       "unit": "unit",
-      "qty": 1022
+      "qty": 1975
     },
     "mint": {
-      "low": 60,
-      "high": 100,
-      "common": 100,
+      "low": 70,
+      "high": 90,
+      "common": 70,
       "unit": "kg",
-      "qty": 262
+      "qty": 190
     },
     "okra": {
       "low": 200,
       "high": 300,
       "common": 300,
       "unit": "kg",
-      "qty": 650
+      "qty": 630
     },
     "onion": {
       "low": 40,
       "high": 44,
       "common": 40,
       "unit": "kg",
-      "qty": 8000
+      "qty": 6500
     },
     "papaya": {
       "low": 40,
       "high": 40,
       "common": 40,
       "unit": "kg",
-      "qty": 210
+      "qty": 255
     },
     "parsley": {
-      "low": 200,
+      "low": 280,
       "high": 300,
-      "common": 300,
+      "common": 280,
       "unit": "kg",
-      "qty": 265
+      "qty": 242
     },
     "pattypan": {
       "low": 20,
-      "high": 30,
-      "common": 30,
+      "high": 25,
+      "common": 25,
       "unit": "unit",
-      "qty": 3420
+      "qty": 2805
     },
     "peanut": {
       "low": 110,
       "high": 120,
       "common": 120,
       "unit": "kg",
-      "qty": 510
+      "qty": 720
     },
     "pepper-hot": {
       "low": 300,
-      "high": 400,
+      "high": 300,
       "common": 300,
       "unit": "kg",
-      "qty": 135
+      "qty": 350
     },
     "pepper-sweet": {
-      "low": 80,
-      "high": 100,
-      "common": 90,
+      "low": 110,
+      "high": 120,
+      "common": 120,
       "unit": "kg",
-      "qty": 1575
+      "qty": 1350
     },
     "petsai": {
-      "low": 20,
-      "high": 35,
-      "common": 35,
+      "low": 10,
+      "high": 25,
+      "common": 20,
       "unit": "unit",
-      "qty": 1340
+      "qty": 1060
     },
     "potato": {
       "low": 40,
       "high": 44,
       "common": 40,
       "unit": "kg",
-      "qty": 5640
+      "qty": 7000
     },
     "pumpkin": {
-      "low": 10,
-      "high": 20,
-      "common": 20,
+      "low": 20,
+      "high": 24,
+      "common": 24,
       "unit": "kg",
-      "qty": 14200
+      "qty": 5600
     },
     "radish": {
       "low": 2,
       "high": 4,
       "common": 4,
       "unit": "unit",
-      "qty": 300
+      "qty": 500
     },
     "shallot": {
       "low": 80,
@@ -245,11 +245,11 @@
       "qty": 2500
     },
     "spinach": {
-      "low": 40,
-      "high": 50,
-      "common": 50,
+      "low": 20,
+      "high": 20,
+      "common": 20,
       "unit": "kg",
-      "qty": 211
+      "qty": 250
     },
     "squash": {
       "low": 40,
@@ -263,14 +263,14 @@
       "high": 40,
       "common": 40,
       "unit": "kg",
-      "qty": 2370
+      "qty": 2300
     },
     "sweetcorn": {
       "low": 10,
       "high": 15,
       "common": 15,
       "unit": "unit",
-      "qty": 1500
+      "qty": 1100
     },
     "taro": {
       "low": 120,
@@ -280,39 +280,39 @@
       "qty": 540
     },
     "thyme": {
-      "low": 100,
-      "high": 150,
-      "common": 150,
+      "low": 80,
+      "high": 130,
+      "common": 100,
       "unit": "kg",
-      "qty": 474
+      "qty": 592
     },
     "tomato": {
       "low": 10,
       "high": 20,
       "common": 20,
       "unit": "kg",
-      "qty": 12335
+      "qty": 20005
     },
     "watercress": {
       "low": 10,
       "high": 15,
       "common": 15,
       "unit": "pkt",
-      "qty": 520
+      "qty": 500
     },
     "watermelon": {
       "low": 40,
-      "high": 60,
-      "common": 60,
+      "high": 40,
+      "common": 40,
       "unit": "kg",
-      "qty": 28400
+      "qty": 13950
     },
     "welsh-onion": {
-      "low": 150,
-      "high": 160,
-      "common": 160,
+      "low": 120,
+      "high": 200,
+      "common": 140,
       "unit": "kg",
-      "qty": 690
+      "qty": 450
     }
   },
   "sentiment_source": "Facebook Mauritian farming groups (raw chatter, unverified)"
