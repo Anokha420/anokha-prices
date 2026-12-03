@@ -4,7 +4,7 @@
   "source_url": "https://ambmauritius.mu/wp-content/uploads/2026/12/DAILY-NWM-STATISTICS-VEG-FRUITS-01.12.26.pdf",
   "updated_count": 40,
   "total_crops": 44,
-  "sentiment": "Association planteur e marchand legume, fruit maurice | BAZE POUR VENDRE TOUT LEGUMES | Legumes frais et Fruits a vendre | ki legume oupe recolter, acheter direk ek planteur.",
+  "sentiment": "",
   "prices": {
     "aubergine": {
       "low": 40,
@@ -314,6 +314,5 @@
       "unit": "kg",
       "qty": 450
     }
-  },
-  "sentiment_source": "Facebook Mauritian farming groups (raw chatter, unverified)"
+  }
 }
