@@ -6,21 +6,21 @@
     "unit": "kg"
   },
   "beetroot": {
-    "n": 548,
-    "last": "2026-12-08",
-    "latest": 10,
+    "n": 549,
+    "last": "2026-12-10",
+    "latest": 15,
     "unit": "unit"
   },
   "spinach": {
-    "n": 356,
-    "last": "2026-12-08",
+    "n": 357,
+    "last": "2026-12-10",
     "latest": 30,
     "unit": "kg"
   },
   "aubergine": {
-    "n": 720,
-    "last": "2026-12-08",
-    "latest": 30,
+    "n": 721,
+    "last": "2026-12-10",
+    "latest": 40,
     "unit": "kg"
   },
   "broccoli": {
@@ -36,116 +36,116 @@
     "unit": "kg"
   },
   "gourd": {
-    "n": 720,
-    "last": "2026-12-08",
-    "latest": 30,
+    "n": 721,
+    "last": "2026-12-10",
+    "latest": 25,
     "unit": "kg"
   },
   "carrot": {
-    "n": 720,
-    "last": "2026-12-08",
+    "n": 721,
+    "last": "2026-12-10",
     "latest": 40,
     "unit": "kg"
   },
   "celery": {
-    "n": 581,
-    "last": "2026-12-04",
-    "latest": 120,
+    "n": 582,
+    "last": "2026-12-10",
+    "latest": 100,
     "unit": "kg"
   },
   "cabbage": {
-    "n": 716,
-    "last": "2026-12-08",
-    "latest": 20,
+    "n": 717,
+    "last": "2026-12-10",
+    "latest": 35,
     "unit": "unit"
   },
   "cauliflower": {
-    "n": 624,
-    "last": "2026-12-04",
+    "n": 625,
+    "last": "2026-12-10",
     "latest": 40,
     "unit": "unit"
   },
   "cucumber": {
-    "n": 720,
-    "last": "2026-12-08",
-    "latest": 10,
+    "n": 721,
+    "last": "2026-12-10",
+    "latest": 20,
     "unit": "unit"
   },
   "coriander": {
-    "n": 715,
-    "last": "2026-12-08",
+    "n": 716,
+    "last": "2026-12-10",
     "latest": 100,
     "unit": "kg"
   },
   "courgette": {
-    "n": 684,
-    "last": "2026-12-08",
-    "latest": 20,
+    "n": 685,
+    "last": "2026-12-10",
+    "latest": 25,
     "unit": "unit"
   },
   "watercress": {
-    "n": 689,
-    "last": "2026-12-08",
+    "n": 690,
+    "last": "2026-12-10",
     "latest": 20,
     "unit": "pkt"
   },
   "garlic": {
-    "n": 523,
-    "last": "2026-12-08",
+    "n": 524,
+    "last": "2026-12-10",
     "latest": 160,
     "unit": "kg"
   },
   "ginger": {
-    "n": 714,
-    "last": "2026-12-08",
-    "latest": 40,
+    "n": 715,
+    "last": "2026-12-10",
+    "latest": 70,
     "unit": "kg"
   },
   "pumpkin": {
-    "n": 720,
-    "last": "2026-12-08",
-    "latest": 20,
+    "n": 721,
+    "last": "2026-12-10",
+    "latest": 30,
     "unit": "kg"
   },
   "bean": {
-    "n": 719,
-    "last": "2026-12-08",
-    "latest": 100,
+    "n": 720,
+    "last": "2026-12-10",
+    "latest": 110,
     "unit": "kg"
   },
   "mint": {
-    "n": 703,
-    "last": "2026-12-08",
+    "n": 704,
+    "last": "2026-12-10",
     "latest": 100,
     "unit": "kg"
   },
   "lettuce": {
-    "n": 713,
-    "last": "2026-12-08",
-    "latest": 10,
+    "n": 714,
+    "last": "2026-12-10",
+    "latest": 20,
     "unit": "unit"
   },
   "okra": {
-    "n": 712,
-    "last": "2026-12-08",
-    "latest": 150,
+    "n": 713,
+    "last": "2026-12-10",
+    "latest": 200,
     "unit": "kg"
   },
   "sweetcorn": {
-    "n": 586,
-    "last": "2026-12-08",
-    "latest": 10,
+    "n": 587,
+    "last": "2026-12-10",
+    "latest": 15,
     "unit": "unit"
   },
   "cassava": {
-    "n": 603,
-    "last": "2026-12-04",
-    "latest": 30,
+    "n": 604,
+    "last": "2026-12-10",
+    "latest": 40,
     "unit": "kg"
   },
   "onion": {
-    "n": 555,
-    "last": "2026-12-08",
+    "n": 556,
+    "last": "2026-12-10",
     "latest": 40,
     "unit": "kg"
   },
@@ -156,62 +156,62 @@
     "unit": "kg"
   },
   "sweet-potato": {
-    "n": 677,
-    "last": "2026-12-08",
-    "latest": 20,
+    "n": 678,
+    "last": "2026-12-10",
+    "latest": 30,
     "unit": "kg"
   },
   "pattypan": {
-    "n": 690,
-    "last": "2026-12-08",
-    "latest": 40,
+    "n": 691,
+    "last": "2026-12-10",
+    "latest": 25,
     "unit": "unit"
   },
   "parsley": {
-    "n": 705,
-    "last": "2026-12-08",
-    "latest": 200,
+    "n": 706,
+    "last": "2026-12-10",
+    "latest": 350,
     "unit": "kg"
   },
   "petsai": {
-    "n": 695,
-    "last": "2026-12-08",
-    "latest": 20,
+    "n": 696,
+    "last": "2026-12-10",
+    "latest": 30,
     "unit": "unit"
   },
   "pepper-hot": {
-    "n": 673,
-    "last": "2026-12-08",
-    "latest": 200,
+    "n": 674,
+    "last": "2026-12-10",
+    "latest": 250,
     "unit": "kg"
   },
   "peanut": {
-    "n": 612,
-    "last": "2026-12-08",
-    "latest": 130,
+    "n": 613,
+    "last": "2026-12-10",
+    "latest": 180,
     "unit": "kg"
   },
   "leek": {
-    "n": 570,
-    "last": "2026-12-08",
-    "latest": 10,
+    "n": 571,
+    "last": "2026-12-10",
+    "latest": 15,
     "unit": "unit"
   },
   "pepper-sweet": {
-    "n": 719,
-    "last": "2026-12-08",
-    "latest": 50,
+    "n": 720,
+    "last": "2026-12-10",
+    "latest": 120,
     "unit": "kg"
   },
   "tomato": {
-    "n": 720,
-    "last": "2026-12-08",
+    "n": 721,
+    "last": "2026-12-10",
     "latest": 20,
     "unit": "kg"
   },
   "potato": {
-    "n": 633,
-    "last": "2026-12-08",
+    "n": 634,
+    "last": "2026-12-10",
     "latest": 40,
     "unit": "kg"
   },
@@ -222,27 +222,27 @@
     "unit": "unit"
   },
   "kohlrabi": {
-    "n": 678,
-    "last": "2026-12-08",
-    "latest": 5,
+    "n": 679,
+    "last": "2026-12-10",
+    "latest": 7,
     "unit": "unit"
   },
   "thyme": {
-    "n": 716,
-    "last": "2026-12-08",
+    "n": 717,
+    "last": "2026-12-10",
     "latest": 100,
     "unit": "kg"
   },
   "welsh-onion": {
-    "n": 718,
-    "last": "2026-12-08",
-    "latest": 100,
+    "n": 719,
+    "last": "2026-12-10",
+    "latest": 120,
     "unit": "kg"
   },
   "taro": {
-    "n": 585,
-    "last": "2026-12-08",
-    "latest": 120,
+    "n": 586,
+    "last": "2026-12-10",
+    "latest": 150,
     "unit": "kg"
   },
   "turnip": {
@@ -252,9 +252,9 @@
     "unit": "kg"
   },
   "banana": {
-    "n": 667,
-    "last": "2026-12-08",
-    "latest": 5,
+    "n": 668,
+    "last": "2026-12-10",
+    "latest": 4,
     "unit": "unit"
   },
   "papaya": {
@@ -270,8 +270,8 @@
     "unit": "kg"
   },
   "watermelon": {
-    "n": 411,
-    "last": "2026-12-08",
+    "n": 412,
+    "last": "2026-12-10",
     "latest": 35,
     "unit": "kg"
   }

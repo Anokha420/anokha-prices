@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-11",
  "tiers": {
   "low": {
    "watch": [
-    1,
+    2,
     4
    ],
-   "watchN": 515,
+   "watchN": 518,
    "alert": [
     -14,
     -5
@@ -18,7 +18,7 @@
     5,
     8
    ],
-   "watchN": 690,
+   "watchN": 694,
    "alert": [
     -14,
     0
@@ -30,7 +30,7 @@
     1,
     5
    ],
-   "watchN": 534,
+   "watchN": 540,
    "alert": null
   }
  }
