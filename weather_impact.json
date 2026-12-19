@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "tiers": {
   "low": {
    "watch": [
-    1,
+    2,
     4
    ],
    "watchN": 529,
@@ -21,7 +21,7 @@
    "watchN": 707,
    "alert": [
     -14,
-    0
+    1
    ],
    "alertN": 28
   },
