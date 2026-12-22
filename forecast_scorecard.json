@@ -4,22 +4,22 @@
    "method": "flat",
    "modelFrom": null,
    "err7": 5,
-   "err28": 6,
+   "err28": 5,
    "err56": 12,
-   "flatErr28": 6,
+   "flatErr28": 5,
    "cover": 86,
-   "tested": 94,
+   "tested": 95,
    "unpredictable": false
   },
   "aubergine": {
    "method": "model",
    "modelFrom": 14,
    "err7": 27,
-   "err28": 41,
+   "err28": 40,
    "err56": 46,
    "flatErr28": 57,
    "cover": 74,
-   "tested": 94,
+   "tested": 95,
    "unpredictable": false
   },
   "sweetcorn": {
@@ -30,7 +30,7 @@
    "err56": 14,
    "flatErr28": 12,
    "cover": 96,
-   "tested": 94,
+   "tested": 95,
    "unpredictable": false
   },
   "spinach": {
@@ -41,7 +41,7 @@
    "err56": 26,
    "flatErr28": 22,
    "cover": 89,
-   "tested": 62,
+   "tested": 63,
    "unpredictable": false
   },
   "watercress": {
@@ -52,7 +52,7 @@
    "err56": 21,
    "flatErr28": 15,
    "cover": 87,
-   "tested": 94,
+   "tested": 95,
    "unpredictable": false
   },
   "shallot": {
@@ -74,18 +74,18 @@
    "err56": 18,
    "flatErr28": 14,
    "cover": 83,
-   "tested": 94,
+   "tested": 95,
    "unpredictable": false
   },
   "welsh-onion": {
    "method": "model",
    "modelFrom": 56,
-   "err7": 14,
+   "err7": 15,
    "err28": 20,
    "err56": 28,
    "flatErr28": 20,
    "cover": 86,
-   "tested": 94,
+   "tested": 95,
    "unpredictable": false
   },
   "courgette": {
@@ -93,10 +93,10 @@
    "modelFrom": 42,
    "err7": 29,
    "err28": 53,
-   "err56": 65,
+   "err56": 66,
    "flatErr28": 53,
    "cover": 76,
-   "tested": 93,
+   "tested": 94,
    "unpredictable": true
   },
   "bean": {
@@ -107,7 +107,7 @@
    "err56": 40,
    "flatErr28": 34,
    "cover": 79,
-   "tested": 94,
+   "tested": 95,
    "unpredictable": false
   },
   "thyme": {
@@ -118,40 +118,40 @@
    "err56": 35,
    "flatErr28": 39,
    "cover": 84,
-   "tested": 94,
+   "tested": 95,
    "unpredictable": false
   },
   "petsai": {
    "method": "model",
    "modelFrom": 28,
-   "err7": 14,
+   "err7": 15,
    "err28": 23,
    "err56": 26,
    "flatErr28": 23,
-   "cover": 83,
+   "cover": 84,
    "tested": 95,
    "unpredictable": false
   },
   "leek": {
    "method": "model",
    "modelFrom": 14,
-   "err7": 19,
+   "err7": 18,
    "err28": 23,
    "err56": 30,
    "flatErr28": 26,
    "cover": 81,
-   "tested": 92,
+   "tested": 93,
    "unpredictable": false
   },
   "pumpkin": {
    "method": "model",
    "modelFrom": 42,
    "err7": 18,
-   "err28": 27,
+   "err28": 28,
    "err56": 31,
-   "flatErr28": 27,
-   "cover": 78,
-   "tested": 94,
+   "flatErr28": 28,
+   "cover": 77,
+   "tested": 95,
    "unpredictable": false
   },
   "squash": {
@@ -190,23 +190,23 @@
   "pepper-sweet": {
    "method": "model",
    "modelFrom": 7,
-   "err7": 23,
+   "err7": 24,
    "err28": 32,
    "err56": 34,
    "flatErr28": 42,
    "cover": 80,
-   "tested": 94,
+   "tested": 95,
    "unpredictable": false
   },
   "peanut": {
    "method": "model",
    "modelFrom": 7,
-   "err7": 12,
-   "err28": 13,
+   "err7": 11,
+   "err28": 12,
    "err56": 14,
    "flatErr28": 14,
-   "cover": 76,
-   "tested": 93,
+   "cover": 77,
+   "tested": 94,
    "unpredictable": false
   },
   "watermelon": {
@@ -216,30 +216,30 @@
    "err28": 35,
    "err56": 41,
    "flatErr28": 49,
-   "cover": 77,
-   "tested": 61,
+   "cover": 78,
+   "tested": 62,
    "unpredictable": false
   },
   "parsley": {
    "method": "model",
    "modelFrom": 7,
-   "err7": 37,
-   "err28": 43,
+   "err7": 36,
+   "err28": 46,
    "err56": 49,
-   "flatErr28": 52,
-   "cover": 78,
-   "tested": 94,
-   "unpredictable": false
+   "flatErr28": 61,
+   "cover": 79,
+   "tested": 95,
+   "unpredictable": true
   },
   "taro": {
    "method": "flat",
    "modelFrom": null,
-   "err7": 17,
+   "err7": 16,
    "err28": 20,
    "err56": 21,
    "flatErr28": 20,
    "cover": 82,
-   "tested": 94,
+   "tested": 95,
    "unpredictable": false
   },
   "okra": {
@@ -248,53 +248,53 @@
    "err7": 27,
    "err28": 40,
    "err56": 53,
-   "flatErr28": 46,
-   "cover": 78,
-   "tested": 94,
+   "flatErr28": 47,
+   "cover": 79,
+   "tested": 95,
    "unpredictable": false
   },
   "lettuce": {
    "method": "model",
    "modelFrom": 28,
    "err7": 24,
-   "err28": 36,
+   "err28": 35,
    "err56": 43,
    "flatErr28": 35,
    "cover": 83,
-   "tested": 94,
+   "tested": 95,
    "unpredictable": false
   },
   "cabbage": {
    "method": "model",
    "modelFrom": 28,
-   "err7": 25,
-   "err28": 35,
+   "err7": 26,
+   "err28": 36,
    "err56": 43,
-   "flatErr28": 39,
+   "flatErr28": 40,
    "cover": 78,
-   "tested": 94,
+   "tested": 95,
    "unpredictable": false
   },
   "gourd": {
    "method": "model",
    "modelFrom": 42,
-   "err7": 22,
+   "err7": 23,
    "err28": 29,
-   "err56": 33,
+   "err56": 32,
    "flatErr28": 29,
    "cover": 84,
-   "tested": 94,
+   "tested": 95,
    "unpredictable": false
   },
   "mint": {
    "method": "model",
    "modelFrom": 21,
-   "err7": 24,
+   "err7": 23,
    "err28": 29,
    "err56": 30,
    "flatErr28": 34,
    "cover": 86,
-   "tested": 94,
+   "tested": 95,
    "unpredictable": false
   },
   "potato": {
@@ -305,7 +305,7 @@
    "err56": 22,
    "flatErr28": 14,
    "cover": 85,
-   "tested": 94,
+   "tested": 95,
    "unpredictable": false
   },
   "broccoli": {
@@ -327,18 +327,18 @@
    "err56": 37,
    "flatErr28": 36,
    "cover": 72,
-   "tested": 92,
+   "tested": 93,
    "unpredictable": false
   },
   "sweet-potato": {
    "method": "flat",
    "modelFrom": null,
    "err7": 21,
-   "err28": 27,
+   "err28": 28,
    "err56": 30,
-   "flatErr28": 27,
+   "flatErr28": 28,
    "cover": 72,
-   "tested": 94,
+   "tested": 95,
    "unpredictable": false
   },
   "pattypan": {
@@ -348,30 +348,30 @@
    "err28": 29,
    "err56": 34,
    "flatErr28": 32,
-   "cover": 80,
-   "tested": 94,
+   "cover": 81,
+   "tested": 95,
    "unpredictable": false
   },
   "beetroot": {
    "method": "model",
-   "modelFrom": 21,
+   "modelFrom": 28,
    "err7": 16,
-   "err28": 23,
+   "err28": 24,
    "err56": 30,
    "flatErr28": 27,
-   "cover": 80,
-   "tested": 87,
+   "cover": 81,
+   "tested": 88,
    "unpredictable": false
   },
   "pepper-hot": {
    "method": "model",
-   "modelFrom": 28,
-   "err7": 15,
+   "modelFrom": 21,
+   "err7": 16,
    "err28": 29,
    "err56": 31,
    "flatErr28": 30,
    "cover": 85,
-   "tested": 94,
+   "tested": 95,
    "unpredictable": false
   },
   "ginger": {
@@ -379,21 +379,21 @@
    "modelFrom": null,
    "err7": 14,
    "err28": 21,
-   "err56": 23,
+   "err56": 22,
    "flatErr28": 21,
    "cover": 85,
-   "tested": 94,
+   "tested": 95,
    "unpredictable": false
   },
   "cucumber": {
    "method": "model",
-   "modelFrom": 42,
-   "err7": 25,
-   "err28": 36,
+   "modelFrom": 21,
+   "err7": 24,
+   "err28": 38,
    "err56": 45,
    "flatErr28": 36,
-   "cover": 77,
-   "tested": 94,
+   "cover": 70,
+   "tested": 95,
    "unpredictable": false
   },
   "cassava": {
@@ -404,7 +404,7 @@
    "err56": 16,
    "flatErr28": 13,
    "cover": 87,
-   "tested": 92,
+   "tested": 93,
    "unpredictable": false
   },
   "celery": {
@@ -426,40 +426,40 @@
    "err56": 52,
    "flatErr28": 34,
    "cover": 81,
-   "tested": 94,
+   "tested": 95,
    "unpredictable": false
   },
   "tomato": {
    "method": "model",
    "modelFrom": 14,
-   "err7": 26,
+   "err7": 25,
    "err28": 40,
    "err56": 48,
    "flatErr28": 42,
    "cover": 79,
-   "tested": 94,
+   "tested": 95,
    "unpredictable": false
   },
   "kohlrabi": {
    "method": "flat",
    "modelFrom": null,
    "err7": 15,
-   "err28": 21,
+   "err28": 22,
    "err56": 25,
-   "flatErr28": 21,
+   "flatErr28": 22,
    "cover": 82,
-   "tested": 94,
+   "tested": 95,
    "unpredictable": false
   },
   "coriander": {
    "method": "model",
    "modelFrom": 7,
-   "err7": 39,
-   "err28": 52,
-   "err56": 57,
-   "flatErr28": 65,
-   "cover": 77,
-   "tested": 94,
+   "err7": 40,
+   "err28": 55,
+   "err56": 59,
+   "flatErr28": 68,
+   "cover": 76,
+   "tested": 95,
    "unpredictable": true
   },
   "garlic": {
@@ -470,7 +470,7 @@
    "err56": 0,
    "flatErr28": 0,
    "cover": 100,
-   "tested": 94,
+   "tested": 95,
    "unpredictable": false
   }
  },
@@ -478,27 +478,27 @@
   "7": {
    "meanErr": 19.6,
    "flatMeanErr": 20.0,
-   "n": 3875
+   "n": 3912
   },
   "14": {
    "meanErr": 23.2,
    "flatMeanErr": 24.2,
-   "n": 3836
+   "n": 3872
   },
   "21": {
-   "meanErr": 25.9,
+   "meanErr": 26.0,
    "flatMeanErr": 27.7,
-   "n": 3780
+   "n": 3816
   },
   "28": {
-   "meanErr": 27.7,
-   "flatMeanErr": 30.3,
-   "n": 3742
+   "meanErr": 27.8,
+   "flatMeanErr": 30.6,
+   "n": 3778
   },
   "42": {
    "meanErr": 30.7,
    "flatMeanErr": 35.4,
-   "n": 3650
+   "n": 3686
   },
   "56": {
    "meanErr": 33.5,
@@ -509,43 +509,43 @@
  "coefficients": {
   "low/7": {
    "bias": -0.039,
-   "revert": -0.079,
-   "momentum": -0.24,
-   "season": 0.172,
-   "seasonGap": 0.152,
-   "volume": -0.035,
+   "revert": -0.08,
+   "momentum": -0.238,
+   "season": 0.173,
+   "seasonGap": 0.149,
+   "volume": -0.036,
    "rain21": 0.005,
    "rain7": 0.03,
    "festival": -0.02
   },
   "low/14": {
-   "bias": -0.042,
-   "revert": -0.1,
+   "bias": -0.041,
+   "revert": -0.101,
    "momentum": -0.2,
-   "season": 0.164,
-   "seasonGap": 0.169,
-   "volume": -0.03,
+   "season": 0.165,
+   "seasonGap": 0.166,
+   "volume": -0.031,
    "rain21": 0.013,
-   "rain7": 0.025,
+   "rain7": 0.024,
    "festival": -0.02
   },
   "low/21": {
    "bias": -0.047,
    "revert": -0.112,
-   "momentum": -0.215,
-   "season": 0.032,
-   "seasonGap": 0.226,
-   "volume": -0.034,
+   "momentum": -0.217,
+   "season": 0.034,
+   "seasonGap": 0.224,
+   "volume": -0.033,
    "rain21": 0.023,
-   "rain7": 0.027,
+   "rain7": 0.028,
    "festival": -0.017
   },
   "low/28": {
-   "bias": -0.055,
-   "revert": -0.115,
-   "momentum": -0.201,
-   "season": 0.123,
-   "seasonGap": 0.276,
+   "bias": -0.054,
+   "revert": -0.116,
+   "momentum": -0.2,
+   "season": 0.127,
+   "seasonGap": 0.272,
    "volume": -0.031,
    "rain21": 0.012,
    "rain7": 0.037,
@@ -553,66 +553,66 @@
   },
   "low/42": {
    "bias": -0.056,
-   "revert": -0.13,
+   "revert": -0.132,
    "momentum": -0.184,
-   "season": 0.178,
-   "seasonGap": 0.337,
-   "volume": -0.042,
+   "season": 0.182,
+   "seasonGap": 0.334,
+   "volume": -0.043,
    "rain21": 0.039,
-   "rain7": 0.017,
-   "festival": -0.014
+   "rain7": 0.018,
+   "festival": -0.013
   },
   "low/56": {
    "bias": -0.065,
-   "revert": -0.14,
-   "momentum": -0.167,
-   "season": 0.15,
-   "seasonGap": 0.384,
-   "volume": -0.052,
-   "rain21": 0.044,
-   "rain7": 0.025,
+   "revert": -0.142,
+   "momentum": -0.166,
+   "season": 0.146,
+   "seasonGap": 0.38,
+   "volume": -0.051,
+   "rain21": 0.045,
+   "rain7": 0.026,
    "festival": -0.008
   },
   "mid/7": {
    "bias": -0.062,
-   "revert": -0.112,
+   "revert": -0.111,
    "momentum": -0.126,
-   "season": 0.031,
-   "seasonGap": 0.171,
+   "season": 0.02,
+   "seasonGap": 0.173,
    "volume": -0.057,
-   "rain21": -0.031,
+   "rain21": -0.032,
    "rain7": 0.039,
    "festival": -0.018
   },
   "mid/14": {
    "bias": -0.074,
-   "revert": -0.128,
-   "momentum": -0.126,
-   "season": -0.011,
-   "seasonGap": 0.262,
-   "volume": -0.075,
-   "rain21": -0.008,
-   "rain7": 0.029,
-   "festival": 0.001
+   "revert": -0.129,
+   "momentum": -0.124,
+   "season": -0.027,
+   "seasonGap": 0.264,
+   "volume": -0.077,
+   "rain21": -0.009,
+   "rain7": 0.027,
+   "festival": -0.0
   },
   "mid/21": {
    "bias": -0.084,
-   "revert": -0.156,
-   "momentum": -0.106,
-   "season": -0.057,
-   "seasonGap": 0.332,
-   "volume": -0.093,
-   "rain21": 0.006,
-   "rain7": 0.006,
-   "festival": -0.013
+   "revert": -0.157,
+   "momentum": -0.105,
+   "season": -0.071,
+   "seasonGap": 0.334,
+   "volume": -0.095,
+   "rain21": 0.007,
+   "rain7": 0.005,
+   "festival": -0.014
   },
   "mid/28": {
    "bias": -0.095,
    "revert": -0.159,
-   "momentum": -0.095,
-   "season": 0.01,
-   "seasonGap": 0.384,
-   "volume": -0.098,
+   "momentum": -0.096,
+   "season": 0.002,
+   "seasonGap": 0.385,
+   "volume": -0.099,
    "rain21": 0.029,
    "rain7": 0.003,
    "festival": 0.004
@@ -621,90 +621,90 @@
    "bias": -0.126,
    "revert": -0.192,
    "momentum": -0.079,
-   "season": -0.043,
+   "season": -0.049,
    "seasonGap": 0.466,
    "volume": -0.117,
    "rain21": 0.056,
    "rain7": 0.006,
-   "festival": 0.022
+   "festival": 0.023
   },
   "mid/56": {
    "bias": -0.148,
    "revert": -0.218,
-   "momentum": -0.073,
-   "season": -0.083,
-   "seasonGap": 0.519,
+   "momentum": -0.071,
+   "season": -0.09,
+   "seasonGap": 0.518,
    "volume": -0.14,
-   "rain21": 0.034,
+   "rain21": 0.033,
    "rain7": 0.024,
    "festival": 0.025
   },
   "high/7": {
    "bias": -0.053,
    "revert": -0.084,
-   "momentum": -0.131,
-   "season": -0.133,
-   "seasonGap": 0.236,
+   "momentum": -0.132,
+   "season": -0.15,
+   "seasonGap": 0.237,
    "volume": -0.052,
-   "rain21": 0.007,
+   "rain21": 0.008,
    "rain7": 0.025,
    "festival": -0.015
   },
   "high/14": {
-   "bias": -0.067,
-   "revert": -0.116,
-   "momentum": -0.1,
-   "season": -0.162,
-   "seasonGap": 0.312,
-   "volume": -0.061,
+   "bias": -0.068,
+   "revert": -0.117,
+   "momentum": -0.096,
+   "season": -0.179,
+   "seasonGap": 0.314,
+   "volume": -0.059,
    "rain21": 0.031,
-   "rain7": 0.028,
-   "festival": 0.004
+   "rain7": 0.03,
+   "festival": 0.007
   },
   "high/21": {
    "bias": -0.064,
-   "revert": -0.138,
-   "momentum": -0.072,
-   "season": -0.077,
+   "revert": -0.137,
+   "momentum": -0.071,
+   "season": -0.073,
    "seasonGap": 0.383,
-   "volume": -0.1,
-   "rain21": 0.085,
-   "rain7": -0.016,
-   "festival": -0.028
+   "volume": -0.099,
+   "rain21": 0.083,
+   "rain7": -0.014,
+   "festival": -0.026
   },
   "high/28": {
-   "bias": -0.081,
-   "revert": -0.159,
+   "bias": -0.08,
+   "revert": -0.158,
    "momentum": -0.06,
    "season": -0.115,
-   "seasonGap": 0.421,
-   "volume": -0.134,
-   "rain21": 0.106,
+   "seasonGap": 0.423,
+   "volume": -0.133,
+   "rain21": 0.105,
    "rain7": -0.004,
-   "festival": 0.002
+   "festival": 0.005
   },
   "high/42": {
-   "bias": -0.114,
-   "revert": -0.197,
+   "bias": -0.113,
+   "revert": -0.196,
    "momentum": -0.041,
    "season": -0.006,
-   "seasonGap": 0.482,
-   "volume": -0.172,
-   "rain21": 0.095,
-   "rain7": 0.038,
-   "festival": 0.011
+   "seasonGap": 0.485,
+   "volume": -0.171,
+   "rain21": 0.093,
+   "rain7": 0.04,
+   "festival": 0.015
   },
   "high/56": {
-   "bias": -0.123,
+   "bias": -0.122,
    "revert": -0.21,
    "momentum": -0.063,
-   "season": -0.022,
-   "seasonGap": 0.516,
+   "season": -0.015,
+   "seasonGap": 0.518,
    "volume": -0.191,
-   "rain21": 0.094,
+   "rain21": 0.093,
    "rain7": 0.046,
    "festival": 0.018
   }
  },
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }
