@@ -212,11 +212,11 @@
   "watermelon": {
    "method": "model",
    "modelFrom": 7,
-   "err7": 26,
+   "err7": 27,
    "err28": 35,
    "err56": 41,
    "flatErr28": 49,
-   "cover": 78,
+   "cover": 77,
    "tested": 62,
    "unpredictable": false
   },
@@ -239,7 +239,7 @@
    "err56": 21,
    "flatErr28": 20,
    "cover": 82,
-   "tested": 95,
+   "tested": 96,
    "unpredictable": false
   },
   "okra": {
@@ -488,12 +488,12 @@
   "21": {
    "meanErr": 26.0,
    "flatMeanErr": 27.7,
-   "n": 3816
+   "n": 3817
   },
   "28": {
    "meanErr": 27.8,
    "flatMeanErr": 30.6,
-   "n": 3778
+   "n": 3779
   },
   "42": {
    "meanErr": 30.7,
@@ -510,9 +510,9 @@
   "low/7": {
    "bias": -0.039,
    "revert": -0.08,
-   "momentum": -0.238,
+   "momentum": -0.237,
    "season": 0.173,
-   "seasonGap": 0.149,
+   "seasonGap": 0.148,
    "volume": -0.036,
    "rain21": 0.005,
    "rain7": 0.03,
@@ -521,7 +521,7 @@
   "low/14": {
    "bias": -0.041,
    "revert": -0.101,
-   "momentum": -0.2,
+   "momentum": -0.201,
    "season": 0.165,
    "seasonGap": 0.166,
    "volume": -0.031,
@@ -531,9 +531,9 @@
   },
   "low/21": {
    "bias": -0.047,
-   "revert": -0.112,
+   "revert": -0.113,
    "momentum": -0.217,
-   "season": 0.034,
+   "season": 0.032,
    "seasonGap": 0.224,
    "volume": -0.033,
    "rain21": 0.023,
@@ -544,53 +544,53 @@
    "bias": -0.054,
    "revert": -0.116,
    "momentum": -0.2,
-   "season": 0.127,
-   "seasonGap": 0.272,
-   "volume": -0.031,
+   "season": 0.128,
+   "seasonGap": 0.27,
+   "volume": -0.03,
    "rain21": 0.012,
    "rain7": 0.037,
-   "festival": -0.018
+   "festival": -0.017
   },
   "low/42": {
-   "bias": -0.056,
+   "bias": -0.055,
    "revert": -0.132,
    "momentum": -0.184,
-   "season": 0.182,
-   "seasonGap": 0.334,
+   "season": 0.184,
+   "seasonGap": 0.332,
    "volume": -0.043,
-   "rain21": 0.039,
-   "rain7": 0.018,
-   "festival": -0.013
+   "rain21": 0.04,
+   "rain7": 0.017,
+   "festival": -0.012
   },
   "low/56": {
    "bias": -0.065,
-   "revert": -0.142,
+   "revert": -0.143,
    "momentum": -0.166,
-   "season": 0.146,
-   "seasonGap": 0.38,
-   "volume": -0.051,
-   "rain21": 0.045,
+   "season": 0.147,
+   "seasonGap": 0.379,
+   "volume": -0.052,
+   "rain21": 0.044,
    "rain7": 0.026,
    "festival": -0.008
   },
   "mid/7": {
    "bias": -0.062,
    "revert": -0.111,
-   "momentum": -0.126,
-   "season": 0.02,
-   "seasonGap": 0.173,
-   "volume": -0.057,
-   "rain21": -0.032,
+   "momentum": -0.127,
+   "season": 0.015,
+   "seasonGap": 0.172,
+   "volume": -0.055,
+   "rain21": -0.031,
    "rain7": 0.039,
    "festival": -0.018
   },
   "mid/14": {
    "bias": -0.074,
-   "revert": -0.129,
-   "momentum": -0.124,
-   "season": -0.027,
-   "seasonGap": 0.264,
-   "volume": -0.077,
+   "revert": -0.128,
+   "momentum": -0.126,
+   "season": -0.029,
+   "seasonGap": 0.265,
+   "volume": -0.076,
    "rain21": -0.009,
    "rain7": 0.027,
    "festival": -0.0
@@ -599,9 +599,9 @@
    "bias": -0.084,
    "revert": -0.157,
    "momentum": -0.105,
-   "season": -0.071,
+   "season": -0.073,
    "seasonGap": 0.334,
-   "volume": -0.095,
+   "volume": -0.094,
    "rain21": 0.007,
    "rain7": 0.005,
    "festival": -0.014
@@ -620,19 +620,19 @@
   "mid/42": {
    "bias": -0.126,
    "revert": -0.192,
-   "momentum": -0.079,
+   "momentum": -0.08,
    "season": -0.049,
    "seasonGap": 0.466,
    "volume": -0.117,
    "rain21": 0.056,
-   "rain7": 0.006,
+   "rain7": 0.007,
    "festival": 0.023
   },
   "mid/56": {
    "bias": -0.148,
    "revert": -0.218,
    "momentum": -0.071,
-   "season": -0.09,
+   "season": -0.091,
    "seasonGap": 0.518,
    "volume": -0.14,
    "rain21": 0.033,
@@ -640,7 +640,7 @@
    "festival": 0.025
   },
   "high/7": {
-   "bias": -0.053,
+   "bias": -0.052,
    "revert": -0.084,
    "momentum": -0.132,
    "season": -0.15,
@@ -654,51 +654,51 @@
    "bias": -0.068,
    "revert": -0.117,
    "momentum": -0.096,
-   "season": -0.179,
-   "seasonGap": 0.314,
+   "season": -0.188,
+   "seasonGap": 0.315,
    "volume": -0.059,
-   "rain21": 0.031,
-   "rain7": 0.03,
+   "rain21": 0.03,
+   "rain7": 0.031,
    "festival": 0.007
   },
   "high/21": {
    "bias": -0.064,
-   "revert": -0.137,
-   "momentum": -0.071,
-   "season": -0.073,
+   "revert": -0.138,
+   "momentum": -0.069,
+   "season": -0.081,
    "seasonGap": 0.383,
    "volume": -0.099,
-   "rain21": 0.083,
-   "rain7": -0.014,
-   "festival": -0.026
+   "rain21": 0.082,
+   "rain7": -0.013,
+   "festival": -0.025
   },
   "high/28": {
    "bias": -0.08,
    "revert": -0.158,
    "momentum": -0.06,
-   "season": -0.115,
+   "season": -0.116,
    "seasonGap": 0.423,
-   "volume": -0.133,
-   "rain21": 0.105,
+   "volume": -0.132,
+   "rain21": 0.104,
    "rain7": -0.004,
-   "festival": 0.005
+   "festival": 0.006
   },
   "high/42": {
    "bias": -0.113,
    "revert": -0.196,
-   "momentum": -0.041,
-   "season": -0.006,
+   "momentum": -0.04,
+   "season": -0.007,
    "seasonGap": 0.485,
    "volume": -0.171,
    "rain21": 0.093,
-   "rain7": 0.04,
-   "festival": 0.015
+   "rain7": 0.039,
+   "festival": 0.016
   },
   "high/56": {
    "bias": -0.122,
    "revert": -0.21,
    "momentum": -0.063,
-   "season": -0.015,
+   "season": -0.017,
    "seasonGap": 0.518,
    "volume": -0.191,
    "rain21": 0.093,
@@ -706,5 +706,5 @@
    "festival": 0.018
   }
  },
- "generated": "2026-12-22"
+ "generated": "2026-12-23"
 }

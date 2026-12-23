@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "tiers": {
   "low": {
    "watch": [
@@ -16,7 +16,7 @@
   "medium": {
    "watch": [
     4,
-    7
+    8
    ],
    "watchN": 707,
    "alert": [
